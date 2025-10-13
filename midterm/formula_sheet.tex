@@ -1,0 +1,102 @@
+\documentclass[12pt]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\title{ECE 300 Midterm Formula Sheet}
+\author{Drew Christensen}
+
+\begin{document}
+\begin{center}
+{\small \textbf{ECE 300 Midterm Formula Sheet}} \\
+{\small Drew Christensen}
+\end{center}
+
+\[
+\varepsilon_0 = 8.85 \cdot 10^{-12} \frac{F}{m} 
+\]
+\[
+\varepsilon = \varepsilon_0 \varepsilon_r
+\]
+\[
+q_e = 1.6 \cdot 10^{-19} C
+\]
+
+\[
+\vec{E} = \frac{\vec{F}}{q} = -\text{grad}~ V \iff -\int E \cdot d\vec{\ell} = V_f - V_i
+\]
+\[
+\vec{D} = \varepsilon \vec{E}
+\]
+\begin{align*}
+\text{div}~\vec{E} &= -\Delta V = 0 \tag*{in charge-free space} \\
+\text{div}~\vec{E} &= -\Delta V = \frac{\rho}{\varepsilon} \tag*{Poisson's}
+\end{align*}
+
+\[
+\oint_S \vec{E} \cdot d\vec{A} = \frac{Q}{\varepsilon} \tag*{Gauss'}
+\]
+\begin{align*}
+\vec{E} &= \frac{q\vec{r}}{4\pi \varepsilon {\lvert\lvert r\rvert\rvert}^3} \tag*{point charge} \\
+\vec{E} &= \frac{\rho_\ell\vec{r}}{2\pi \varepsilon {\lvert\lvert r\rvert\rvert}^2} \tag*{line charge} \\
+\vec{E} &= \frac{\rho_v\vec{r}}{2 \varepsilon {\lvert\lvert r\rvert\rvert}} \tag*{plane charge}
+\end{align*}
+
+\[
+\vec{F} = \frac{q_1q_2\vec{r}}{4\pi \varepsilon{\lvert\lvert r\rvert\rvert}^3} \tag*{Coulomb's}
+\]
+\[
+Q = CV
+\]
+\[
+C = \frac{\varepsilon A}{d}
+\]
+\[
+W = \int F \cdot d\vec{\ell} \tag*{work}
+\]
+\[
+U = \frac{1}{2}CV^2 \tag*{energy of capacitor}
+\]
+\[
+U_q = \frac{qQ}{4\pi\varepsilon_0 {\lvert\lvert r \rvert\rvert}} \tag*{energy of point charge}
+\]
+\[
+U = \int u_e~dV = \frac{1}{2}\varepsilon\int{\lvert\lvert E \rvert\rvert}^2 dV
+\]
+
+\[
+\int_{d\Omega}{\omega} = \int_\Omega {d\omega} \tag*{generalized Stokes'}
+\]
+\begin{alignat*}{3}
+\vec{n}&\times \left(\vec{E}_1 -\vec{E}_2\right) &= 0 \\
+\vec{n}&\cdot \left(\vec{D}_1 - \vec{D}_2\right) &= \rho_s
+\end{alignat*}
+
+\begin{alignat*}{3}
+d\ell^2 &= dx^2 +& dy^2 &+ dz^2 \\
+&= d\rho^2 +& \rho^2~d\phi^2 &+ dz^2 \\
+&= dr^2 +& r^2\sin^2\theta~ d\phi^2 &+ r^2 ~d\theta^2
+\end{alignat*}
+
+\[
+\hat{a}_i = e^i = h_i dq_i
+\]
+\begin{alignat*}{3}
+h_x &= 1,~h_y =& 1,~h_z &= 1 \\
+h_\rho &= 1,~h_\phi =& \rho,~h_z &= 1 \\
+h_r &= 1,~h_\phi =&~r\sin \theta,~h_\theta &= r
+\end{alignat*}
+\begin{align*}
+d\vec{A}_i &= {\star}(e^i) \\
+{\star}\left(e^{i_1} \wedge \cdots \wedge e^{i_k}\right) &= \varepsilon_{i_1 \cdots i_k j_{k+1} \cdots j_n} \left(e^{j_{k+1}} \wedge \cdots \wedge e^{j_n}\right) \\
+\varepsilon_{i_1\cdots i_n} &= (-1)^{\text{permutation number}}
+\end{align*}
+\begin{align*}
+\text{grad}~f &= ~df \\
+\text{curl}~\varphi &= ~{\star}d\varphi \\
+\text{div}~\varphi &= ~{\star}d{\star}\varphi \\
+\Delta f &= {\star}d{\star}df \\
+\vec{a} \times \vec{b} &= {\star}(\vec{a} \wedge \vec{b})
+\end{align*}
+
+\end{document}
+
