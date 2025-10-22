@@ -1,0 +1,114 @@
+\documentclass[12pt]{article}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{multicol}
+\setlength{\columnseprule}{1pt}
+\setlength{\columnsep}{0.25in}
+\title{ECE 300 Formula Sheet}
+\author{Drew Christensen}
+
+\begin{document}
+\begin{center}
+{\small \textbf{ECE 300 Midterm Formula Sheet}} \\
+{\small Drew Christensen}
+\end{center}
+
+\begin{multicols}{2}
+
+\begin{gather*}
+\varepsilon_0 = 8.85 \cdot 10^{-12} \frac{F}{m},~ \varepsilon = \varepsilon_0 \varepsilon_r \\
+\mu_0 = 4\pi \cdot 10^{-7} \frac{H}{m},~ \mu = \mu_0 \mu_r \\
+q_e = 1.6 \cdot 10^{-19} C
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+\mathcal{E} = \oint \vec{v} \times \vec{B} \cdot d\vec{\ell} = -\frac{d\Phi}{dt} \tag*{Lenz's} \\
+\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right) \tag*{Lorentz} \\
+\vec{E} = -\text{grad}~ V \\
+\vec{D} = \varepsilon \vec{E} \\
+\vec{B} = \mu \vec{H} \\
+\vec{J} = \frac{\vec{I}}{A} = \sigma \vec{E} \\
+\text{div}~\vec{D} = \rho_V \\
+\oint_S \vec{E} \cdot d\vec{A} = \frac{Q}{\varepsilon} \tag*{Gauss's} \\
+\text{div}~\vec{B} = 0 \\
+\oint_S \vec{B} \cdot d\vec{A} = 0 \tag*{Gauss's} \\
+\text{curl}~\vec{E} = -\frac{\partial \vec{B}}{\partial t} \tag*{Faraday's} \\
+\text{curl}~\vec{H} = \vec{J}_c + \frac{\partial \vec{D}}{\partial t} \tag*{Maxwell-Amp\`ere}
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+\lvert\lvert B \rvert\rvert = \frac{\mu I}{2\pi {\lvert\lvert r\rvert\rvert}} \tag*{Biot-Savart for wire} \\
+\vec{F} = \frac{q_1q_2\vec{r}}{4\pi \varepsilon{\lvert\lvert r\rvert\rvert}^3} \tag*{Coulomb's} \\
+\vec{E} = \frac{q\vec{r}}{4\pi \varepsilon {\lvert\lvert r\rvert\rvert}^3} \tag*{point charge} \\
+\vec{E} = \frac{\rho_\ell\vec{r}}{2\pi \varepsilon {\lvert\lvert r\rvert\rvert}^2} \tag*{line charge} \\
+\vec{E} = \frac{\rho_v\vec{r}}{2 \varepsilon {\lvert\lvert r\rvert\rvert}} \tag*{plane charge}
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+Q = CV \\
+C = \frac{\varepsilon A}{d} \\
+U = \frac{1}{2}CV^2
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+I = L\Phi \\
+E = \frac{1}{2}LI^2
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+W = \int F \cdot d\vec{\ell} \\
+U_q = \frac{qQ}{4\pi\varepsilon_0 {\lvert\lvert r \rvert\rvert}} \\
+U = \int u_e~dV = \frac{1}{2}\varepsilon\int{\lvert\lvert E \rvert\rvert}^2 dV
+\end{gather*}
+
+\hrule
+
+\begin{gather*}
+\vec{n}\times \left(\vec{E}_1 -\vec{E}_2\right) = 0 \\
+\vec{n}\cdot \left(\vec{D}_1 - \vec{D}_2\right) = \rho_s \\
+\vec{n}\times \left(\vec{H}_1 - \vec{H}_2\right) = \vec{J}_s \\
+\vec{n}\cdot \left(\vec{B}_1 - \vec{B}_2\right) = 0
+\end{gather*}
+
+\hrule
+
+\begin{alignat*}{3}
+h_x &= 1,~h_y =& 1,~h_z &= 1 \\
+h_\rho &= 1,~h_\phi =& \rho,~h_z &= 1 \\
+h_r &= 1,~h_\phi =&~r\sin \theta,~h_\theta &= r
+\end{alignat*}
+
+\hrule
+
+\begin{gather*}
+\hat{a}_i = e^i = h_i dq_i \\
+d\vec{A}_i = {\star}(e^i) \\
+{\star}\left(e^{i_1} \wedge \cdots \wedge e^{i_k}\right) = \varepsilon_{i_1 \cdots i_k j_{k+1} \cdots j_n} \left(e^{j_{k+1}} \wedge \cdots \wedge e^{j_n}\right) \\
+\int_{d\Omega}{\omega} = \int_\Omega {d\omega} \tag*{generalized Stokes'}
+\end{gather*}
+
+\hrule
+
+\begin{align*}
+\text{grad}~f &= ~df \\
+\text{curl}~\varphi &= ~{\star}d\varphi \\
+\text{div}~\varphi &= ~{\star}d{\star}\varphi \\
+\Delta f &= {\star}d{\star}df \\
+\vec{a} \times \vec{b} &= {\star}(\vec{a} \wedge \vec{b})
+\end{align*}
+
+\end{multicols}
+
+\end{document}
+
